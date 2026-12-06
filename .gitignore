@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.DS_Store
+examples/example_cut.json
+*.mp4
+*.mov
+*.wav
